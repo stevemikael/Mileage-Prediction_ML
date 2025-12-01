@@ -1,0 +1,71 @@
+# .stApp {
+#     background-image: url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1920");
+#     background-size: cover;
+#     background-position: center;
+#     background-attachment: fixed;
+# }
+
+
+
+
+
+
+
+
+
+st.markdown("""
+<style>
+
+.stApp {
+    background-image: url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1920");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* TITLE BOX */
+.title-box {
+    background: rgba(0, 0, 0, 0.45);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    width: 60%;
+    margin: 40px auto;
+}
+
+/* REAL FORM CONTAINER (STREAMLIT BLOCK) */
+div.form-container {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 30px;
+    border-radius: 15px;
+    width: 60%;
+    margin: 30px auto;
+    color: white;
+    box-shadow: 0px 5px 25px rgba(0,0,0,0.5);
+}
+
+/* Style input fields */
+.stTextInput > div > div > input,
+.stNumberInput > div > div > input,
+.stSelectbox > div > div {
+    background: rgba(255,255,255,0.15) !important;
+    color: white !important;
+}
+
+.stSelectbox > div > div > svg {
+    fill: white !important;
+}
+
+</style>
+""", unsafe_allow_html=True)
+
+
+# =======================
+# TITLE
+# =======================
+st.markdown("""
+<div class="title-box">
+    <h1 style='color:#00aaff;'>Car Mileage Predictor</h1>
+</div>
+""", unsafe_allow_html=True)
